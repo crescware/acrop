@@ -8,14 +8,14 @@ acrop は TypeScript プロジェクトの import をルールに沿って検査
 
 ### インストール
 
-Node.js 22 以上を使い、検査対象のプロジェクトでお使いのパッケージマネージャーに対応するコマンドを実行します。 [npm の acrop](https://www.npmjs.com/package/acrop)
+Node.js 22 以上を使い、検査対象のプロジェクトでお使いのパッケージマネージャーに対応するコマンドを実行します。 [npm の @crescware/acrop](https://www.npmjs.com/package/@crescware/acrop)
 
 ```sh
 # npm
-npm install --save-dev acrop
+npm install --save-dev @crescware/acrop
 
 # pnpm
-pnpm add --save-dev acrop
+pnpm add --save-dev @crescware/acrop
 ```
 
 ### import の制約を設定する

@@ -1,5 +1,5 @@
 {
-	"name": "acrop",
+	"name": "@crescware/acrop",
 	"version": "0.0.15",
 	"description": "A CLI that checks import boundaries in TypeScript projects.",
 	"keywords": [
@@ -28,6 +28,9 @@
 		"dist"
 	],
 	"type": "module",
+	"publishConfig": {
+		"access": "public"
+	},
 	"scripts": {
 		"bench": "pnpm run build && node ./scripts/benchmark.mts",
 		"build": "pnpm run check && pnpm run build:cli",

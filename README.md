@@ -8,14 +8,14 @@ acrop checks import boundaries in TypeScript projects. Use it to keep domain cod
 
 ### Install acrop
 
-With Node.js 22 or later, run the command for your package manager in the project you want to check. [acrop on npm](https://www.npmjs.com/package/acrop)
+With Node.js 22 or later, run the command for your package manager in the project you want to check. [@crescware/acrop on npm](https://www.npmjs.com/package/@crescware/acrop)
 
 ```sh
 # npm
-npm install --save-dev acrop
+npm install --save-dev @crescware/acrop
 
 # pnpm
-pnpm add --save-dev acrop
+pnpm add --save-dev @crescware/acrop
 ```
 
 ### Define an import boundary
