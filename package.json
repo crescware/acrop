@@ -1,6 +1,6 @@
 {
 	"name": "@crescware/acrop",
-	"version": "0.0.15",
+	"version": "0.0.16",
 	"description": "A CLI that checks import boundaries in TypeScript projects.",
 	"keywords": [
 		"architecture",
